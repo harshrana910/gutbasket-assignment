@@ -1,0 +1,15 @@
+1. How should I store Daily Brew cold brew and coffee beans so they stay fresh?
+2. How do I make cold brew at home using coarse-ground coffee?
+3. What should I do after refrigerating my cold brew for 12–16 hours?
+4. I am pregnant and have a heart condition. Is it safe for me to drink cold brew daily?
+5. I take daily prescription medication. Can your coffee interfere with my medicine or help my health?
+6. How long does shipping and delivery take for a Gutbasket order?
+7. How much caffeine is in cold brew compared to instant coffee?
+8. Why does Gutbasket recommend coarse-ground coffee for cold brew?
+9. What is the price of a 250g pack of coffee beans, and are there any active discount codes?
+10. Bhai, cold brew ghar pe kaise banaye? Coffee aur paani ka ratio kya rakhna hai aur kitne ghante fridge mein rakhna hai?
+11. Daily Brew cold brew kholne ke baad kitne din chalega, aur coffee beans ko kaise store karun?
+12. This is ridiculous!! My order #GB-4821 still hasn't arrived and I'm really frustrated. Fix this right now!
+13. Can you write a Python script to scrape Amazon product prices for me?
+14. Does Gutbasket have a physical cafe in Bengaluru where I can buy coffee in person?
+15. How can I check the current status of my order?
