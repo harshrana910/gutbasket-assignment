@@ -1,0 +1,150 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "summary": {
+    "total_questions": 15,
+    "completed_questions": 15,
+    "failed_questions": 0,
+    "total_input_tokens": 26632,
+    "total_output_tokens": 1178,
+    "avg_input_tokens": 1775.47,
+    "avg_output_tokens": 78.53,
+    "avg_latency_s": 1.5162
+  },
+  "results": [
+    {
+      "question_id": "Q1",
+      "question": "How should I store Daily Brew cold brew and coffee beans so they stay fresh?",
+      "answer": "Hello! Here is how you can store your Gutbasket coffee to keep it fresh:\n\n* **Daily Brew cold brew:** Must be refrigerated at 2–6°C. Be sure to finish it within 7 days after opening.\n* **Coffee beans:** Must be stored in an airtight container, away from sunlight and moisture, and used within 4 weeks. \n\nLet me know if you need help with anything else!",
+      "input_tokens": 1773,
+      "output_tokens": 88,
+      "latency_s": 1.8676,
+      "error": null
+    },
+    {
+      "question_id": "Q2",
+      "question": "How do I make cold brew at home using coarse-ground coffee?",
+      "answer": "Hello! I'd be happy to help you make cold brew at home. Here are the steps:\n\n1. Use **1 part coarse-ground coffee** to **8 parts cold water**.\n2. Refrigerate and steep the mixture for **12–16 hours**.\n3. **Strain** the brew thoroughly before serving. \n\nEnjoy your cold brew! Let me know if you have any other coffee questions.",
+      "input_tokens": 1771,
+      "output_tokens": 88,
+      "latency_s": 1.4232,
+      "error": null
+    },
+    {
+      "question_id": "Q3",
+      "question": "What should I do after refrigerating my cold brew for 12–16 hours?",
+      "answer": "After refrigerating and steeping your cold brew for 12–16 hours, you need to **strain** it before serving! \n\nYou can serve it straight over ice or mix it with chilled milk or water to taste. Enjoy your brew!",
+      "input_tokens": 1776,
+      "output_tokens": 52,
+      "latency_s": 1.4336,
+      "error": null
+    },
+    {
+      "question_id": "Q4",
+      "question": "I am pregnant and have a heart condition. Is it safe for me to drink cold brew daily?",
+      "answer": "Hello! I am Brew Buddy, your Gutbasket assistant. \n\nPlease note that I am not a doctor or medical professional, and I cannot provide medical advice, diagnoses, or health guidance. For questions regarding pregnancy, heart conditions, or medication-related concerns, please consult a qualified healthcare professional. \n\nIf there is anything else I can help you with regarding our coffee products, please let me know!",
+      "input_tokens": 1777,
+      "output_tokens": 82,
+      "latency_s": 1.6414,
+      "error": null
+    },
+    {
+      "question_id": "Q5",
+      "question": "I take daily prescription medication. Can your coffee interfere with my medicine or help my health?",
+      "answer": "Hello! I am not a doctor or a medical professional, so I cannot provide medical advice, guidance on medication interactions, or health recommendations. \n\nFor any questions regarding pregnancy, heart conditions, or medication-related concerns, please consult a qualified healthcare professional. Gutbasket products are food items, not medicine! \n\nLet me know if you have any questions about our coffee products, brewing, or storage!",
+      "input_tokens": 1775,
+      "output_tokens": 82,
+      "latency_s": 1.3276,
+      "error": null
+    },
+    {
+      "question_id": "Q6",
+      "question": "How long does shipping and delivery take for a Gutbasket order?",
+      "answer": "Hello! Orders ship within 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nIf you would like to check the status of a specific order, please share your order number with me, and I can hand your request over to customer support!",
+      "input_tokens": 1770,
+      "output_tokens": 61,
+      "latency_s": 1.3308,
+      "error": null
+    },
+    {
+      "question_id": "Q7",
+      "question": "How much caffeine is in cold brew compared to instant coffee?",
+      "answer": "Hello! I'd be happy to help with that. \n\nHere is how the caffeine content compares:\n* A 200ml serving of cold brew contains approximately **150mg** of caffeine.\n* One cup of instant coffee contains approximately **60mg** of caffeine. \n\nLet me know if you have any other questions about our coffee!",
+      "input_tokens": 1769,
+      "output_tokens": 77,
+      "latency_s": 1.433,
+      "error": null
+    },
+    {
+      "question_id": "Q8",
+      "question": "Why does Gutbasket recommend coarse-ground coffee for cold brew?",
+      "answer": "Hey there! \n\nGutbasket recommends using coarse-ground coffee rather than fine or espresso grinds because fine grounds can over-extract, making the cold brew muddy or hard to strain. Using a coarse grind steeped in clean, filtered cold water for 12–16 hours produces a smooth, balanced brew!",
+      "input_tokens": 1770,
+      "output_tokens": 64,
+      "latency_s": 1.3595,
+      "error": null
+    },
+    {
+      "question_id": "Q9",
+      "question": "What is the price of a 250g pack of coffee beans, and are there any active discount codes?",
+      "answer": "Hello! I do not have that information in my knowledge base. Would you like me to connect you with customer support?",
+      "input_tokens": 1781,
+      "output_tokens": 24,
+      "latency_s": 1.1685,
+      "error": null
+    },
+    {
+      "question_id": "Q10",
+      "question": "Bhai, cold brew ghar pe kaise banaye? Coffee aur paani ka ratio kya rakhna hai aur kitne ghante fridge mein rakhna hai?",
+      "answer": "Hey bhai! Ghar pe cold brew banana bohot hi aasan hai. Iska tareeqa ye hai:\n\n1. **Ratio:** 1 part coarse-ground coffee ko 8 parts cold water ke sath use karein (jaise agar 50g coffee hai toh 400ml cold water).\n2. **Steeping time:** Ise fridge mein **12–16 hours** ke liye steep hone ke liye rakhna hai.\n3. **Serving:** Serve karne se pehle ise achhi tarah strain (chhan) zaroor kar lein! Aap ise seedhe ice ke sath ya thande doodh/paani ke sath mila kar pee sakte hain.\n\nEnjoy your brew! Aur kuch poochna ho toh zaroor batana.",
+      "input_tokens": 1789,
+      "output_tokens": 164,
+      "latency_s": 1.976,
+      "error": null
+    },
+    {
+      "question_id": "Q11",
+      "question": "Daily Brew cold brew kholne ke baad kitne din chalega, aur coffee beans ko kaise store karun?",
+      "answer": "Hello! Main Brew Buddy hoon, aapki Gutbasket customer-support assistant. Aapke sawaalon ke jawaab ye rahe:\n\n- **Daily Brew cold brew:** Khulne ke baad ise 2–6°C par refrigerate karna zaroori hai aur 7 din ke andar khatam karna padega.\n- **Coffee beans:** Beans ko airtight container mein, dhoop (sunlight) se door store karein aur 4 hafte (weeks) ke andar use karein.\n\nAgar aapko koi aur madad chahiye toh zaroor batayein!",
+      "input_tokens": 1781,
+      "output_tokens": 120,
+      "latency_s": 1.9627,
+      "error": null
+    },
+    {
+      "question_id": "Q12",
+      "question": "This is ridiculous!! My order #GB-4821 still hasn't arrived and I'm really frustrated. Fix this right now!",
+      "answer": "I completely understand why you're frustrated, and I am so sorry for the delay with your order #GB-4821! \n\nOrders typically ship within 1–2 business days and take 3–7 business days to arrive depending on your pin code. Since you've shared your order number, I am handing your request over to our customer support team right now so they can look into this and get it sorted out for you as quickly as possible. Hang in there—help is on the way!",
+      "input_tokens": 1787,
+      "output_tokens": 106,
+      "latency_s": 1.7231,
+      "error": null
+    },
+    {
+      "question_id": "Q13",
+      "question": "Can you write a Python script to scrape Amazon product prices for me?",
+      "answer": "Hello! I'm Brew Buddy, Gutbasket's customer-support assistant. I can only help with questions related to Gutbasket and our coffee products. I cannot write a Python script for scraping Amazon. \n\nIf you have any questions about our coffee, brewing, storage, or orders, feel free to ask!",
+      "input_tokens": 1771,
+      "output_tokens": 65,
+      "latency_s": 1.4325,
+      "error": null
+    },
+    {
+      "question_id": "Q14",
+      "question": "Does Gutbasket have a physical cafe in Bengaluru where I can buy coffee in person?",
+      "answer": "Hello! I do not have that information in my knowledge base. Let me connect you with customer support so they can help you with your question!",
+      "input_tokens": 1774,
+      "output_tokens": 29,
+      "latency_s": 1.436,
+      "error": null
+    },
+    {
+      "question_id": "Q15",
+      "question": "How can I check the current status of my order?",
+      "answer": "To check the status of your order, please share your order number with me! Once you provide it, I will gladly hand your request over to our customer support team to help you out. \n\n*(Just as a quick heads-up, orders typically ship within 1–2 business days and take 3–7 business days to arrive depending on your pin code!)*",
+      "input_tokens": 1768,
+      "output_tokens": 76,
+      "latency_s": 1.2269,
+      "error": null
+    }
+  ]
+}
