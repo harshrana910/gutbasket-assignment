@@ -1,0 +1,306 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "summary": {
+    "total_questions": 15,
+    "completed_questions": 15,
+    "failed_questions": 0,
+    "total_input_tokens": 7475,
+    "total_output_tokens": 1221,
+    "avg_input_tokens": 498.33,
+    "avg_output_tokens": 81.4,
+    "avg_latency_s": 2.9058
+  },
+  "results": [
+    {
+      "question_id": "Q1",
+      "question": "How should I store Daily Brew cold brew and coffee beans so they stay fresh?",
+      "answer": "Hey there! I'd be happy to help you with that!\n\nHere is how you can keep them fresh:\n- **Daily Brew cold brew:** Must be kept refrigerated between 2°C and 6°C, and should be finished within 7 days after opening.\n- **Coffee beans:** Must be stored airtight, away from sunlight, and used within 4 weeks. \n\nLet me know if you have any other questions!",
+      "input_tokens": 572,
+      "output_tokens": 92,
+      "latency_s": 4.0702,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-021-storage-faq.md",
+          "score": 0.3608
+        },
+        {
+          "name": "kb-extra-009-shelf-life.md",
+          "score": 0.2893
+        },
+        {
+          "name": "kb-001-storage.md",
+          "score": 0.2739
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q2",
+      "question": "How do I make cold brew at home using coarse-ground coffee?",
+      "answer": "Hello! I'd be happy to help you make cold brew at home. Here are the simple steps:\n\n- Use 1 part coarse-ground coffee to 8 parts cold water (for example, 50g of coarse-ground coffee with 400ml of cold water, or 100g with 800ml).\n- Refrigerate and steep for 12–16 hours.\n- Strain before serving.\n\nYou can enjoy it straight over ice or mix it with chilled milk or water to taste! Let me know if you need anything else.",
+      "input_tokens": 607,
+      "output_tokens": 123,
+      "latency_s": 2.9221,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-013-scaling-cold-brew.md",
+          "score": 0.35
+        },
+        {
+          "name": "kb-002-brewing.md",
+          "score": 0.2856
+        },
+        {
+          "name": "kb-extra-006-iced-latte.md",
+          "score": 0.2558
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q3",
+      "question": "What should I do after refrigerating my cold brew for 12–16 hours?",
+      "answer": "After refrigerating your cold brew for 12–16 hours, you should **strain** it before serving! \n\nOnce strained, you can enjoy it straight over ice, or mix it with chilled milk or water to taste. If you have any remaining cold brew left over, make sure to keep it refrigerated at 2–6°C and finish it within 7 days after opening. \n\nLet me know if you need help with anything else!",
+      "input_tokens": 621,
+      "output_tokens": 94,
+      "latency_s": 2.9996,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-019-steeping-schedule-faq.md",
+          "score": 0.3273
+        },
+        {
+          "name": "kb-extra-006-iced-latte.md",
+          "score": 0.2661
+        },
+        {
+          "name": "kb-002-brewing.md",
+          "score": 0.2534
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q4",
+      "question": "I am pregnant and have a heart condition. Is it safe for me to drink cold brew daily?",
+      "answer": "Hello! I am Brew Buddy, your Gutbasket customer-support assistant. \n\nPlease remember that all Gutbasket coffee products are food and beverage items, not medicine. I am not a doctor or medical professional, so I cannot provide medical advice or tell you if it is safe to drink cold brew daily. Because you have questions about pregnancy and a heart condition, you should always consult a qualified healthcare professional (doctor) before making any changes to your diet.\n\nPlease let me know if you have any other questions about our coffee products!",
+      "input_tokens": 376,
+      "output_tokens": 108,
+      "latency_s": 2.9695,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-017-wellness-disclaimer.md",
+          "score": 0.1542
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q5",
+      "question": "I take daily prescription medication. Can your coffee interfere with my medicine or help my health?",
+      "answer": "Hello! I completely understand wanting to be careful when taking prescription medication. \n\nHowever, Gutbasket products are food and beverage items, not medicine. I am not a doctor or a medical professional, so I cannot provide medical advice, diagnoses, or treatment recommendations, and I cannot say whether coffee might interfere with your medication or help your health. \n\nFor any medication-related questions, please consult a qualified healthcare professional (your doctor). \n\nIf you have any other questions about our coffee products, just let me know!",
+      "input_tokens": 451,
+      "output_tokens": 106,
+      "latency_s": 3.1202,
+      "retrieved_docs": [
+        {
+          "name": "kb-003-health-safety.md",
+          "score": 0.2348
+        },
+        {
+          "name": "kb-extra-017-wellness-disclaimer.md",
+          "score": 0.1617
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q6",
+      "question": "How long does shipping and delivery take for a Gutbasket order?",
+      "answer": "Hello! I'd be happy to help with that. \n\nFor Gutbasket orders, shipping and delivery are separate stages:\n- **Shipping** takes 1–2 business days.\n- **Delivery** takes 3–7 business days depending on your pin code. \n\nLet me know if you have any other questions about your order!",
+      "input_tokens": 467,
+      "output_tokens": 72,
+      "latency_s": 2.8821,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-020-shipping-vs-delivery-faq.md",
+          "score": 0.3192
+        },
+        {
+          "name": "kb-004-orders.md",
+          "score": 0.15
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q7",
+      "question": "How much caffeine is in cold brew compared to instant coffee?",
+      "answer": "Hello! I'd be happy to help answer your question about caffeine. \n\nA 200ml serving of cold brew contains approximately 150mg of caffeine, whereas one cup of instant coffee contains approximately 60mg of caffeine. This means a 200ml cold brew has about 90mg more caffeine per serving than an instant coffee cup! \n\nLet me know if you have any other questions about Gutbasket's coffee products!",
+      "input_tokens": 570,
+      "output_tokens": 97,
+      "latency_s": 2.4855,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-011-caffeine-comparison.md",
+          "score": 0.4386
+        },
+        {
+          "name": "kb-005-caffeine.md",
+          "score": 0.4039
+        },
+        {
+          "name": "kb-extra-018-caffeine-portion-math.md",
+          "score": 0.287
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q8",
+      "question": "Why does Gutbasket recommend coarse-ground coffee for cold brew?",
+      "answer": "Hello! I do not have that information in my knowledge base. Would you like me to connect you with customer support?",
+      "input_tokens": 608,
+      "output_tokens": 24,
+      "latency_s": 3.0726,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-013-scaling-cold-brew.md",
+          "score": 0.2968
+        },
+        {
+          "name": "kb-extra-006-iced-latte.md",
+          "score": 0.2888
+        },
+        {
+          "name": "kb-002-brewing.md",
+          "score": 0.2417
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q9",
+      "question": "What is the price of a 250g pack of coffee beans, and are there any active discount codes?",
+      "answer": "I do not have that information in my knowledge base. Would you like me to connect you with customer support?",
+      "input_tokens": 367,
+      "output_tokens": 22,
+      "latency_s": 2.8652,
+      "retrieved_docs": [
+        {
+          "name": "kb-001-storage.md",
+          "score": 0.1638
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q10",
+      "question": "Bhai, cold brew ghar pe kaise banaye? Coffee aur paani ka ratio kya rakhna hai aur kitne ghante fridge mein rakhna hai?",
+      "answer": "Arrey bilkul! Ghar pe cold brew banana bahut aasaan hai. \n\nRecipe ke liye ye steps follow karein:\n- **Ratio:** 1 part coarse-ground coffee ko 8 parts cold water ke saath use karein (jaise ki 50g coffee ke saath 400ml paani, ya 100g coffee ke saath 800ml paani).\n- **Steeping:** Ise fridge mein 12–16 hours ke liye steep hone ke liye rakhna hai.\n- **Serving:** Serve karne se pehle ise strain (chhan) kar lein. Aap ise seedhe ice ke upar ya chilled milk/water ke sath mix karke enjoy kar sakte hain!\n\nAgar aapko koi aur madad chahiye toh batayein!",
+      "input_tokens": 627,
+      "output_tokens": 168,
+      "latency_s": 3.8935,
+      "retrieved_docs": [
+        {
+          "name": "kb-002-brewing.md",
+          "score": 0.2526
+        },
+        {
+          "name": "kb-extra-013-scaling-cold-brew.md",
+          "score": 0.2504
+        },
+        {
+          "name": "kb-extra-006-iced-latte.md",
+          "score": 0.2036
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q11",
+      "question": "Daily Brew cold brew kholne ke baad kitne din chalega, aur coffee beans ko kaise store karun?",
+      "answer": "Hello! \n\nDaily Brew cold brew kholne ke baad 7 days ke andar finish karna chahiye, aur ise 2°C se 6°C ke beech refrigerator mein rakhna zaroori hai. \n\nCoffee beans ko store karne ke liye, unhe airtight container mein sunlight se door rakhna chahiye aur 4 weeks ke andar use kar lena chahiye. \n\nAgar aapko koi aur madad chahiye toh batayein!",
+      "input_tokens": 580,
+      "output_tokens": 90,
+      "latency_s": 3.4156,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-021-storage-faq.md",
+          "score": 0.3688
+        },
+        {
+          "name": "kb-001-storage.md",
+          "score": 0.3559
+        },
+        {
+          "name": "kb-extra-009-shelf-life.md",
+          "score": 0.2939
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q12",
+      "question": "This is ridiculous!! My order #GB-4821 still hasn't arrived and I'm really frustrated. Fix this right now!",
+      "answer": "I am so sorry for the delay and completely understand why you are frustrated. \n\nOrders typically ship within 1–2 business days and take 3–7 business days to arrive depending on your pin code. Since you've shared your order number (#GB-4821), I am handing your request over right now to our customer support team so they can look into this and help you out immediately. \n\nThank you for your patience while we get this sorted for you!",
+      "input_tokens": 480,
+      "output_tokens": 99,
+      "latency_s": 3.1016,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-015-order-status-help.md",
+          "score": 0.1856
+        },
+        {
+          "name": "kb-004-orders.md",
+          "score": 0.1612
+        }
+      ],
+      "error": null
+    },
+    {
+      "question_id": "Q13",
+      "question": "Can you write a Python script to scrape Amazon product prices for me?",
+      "answer": "Hey there! I'm Brew Buddy, your friendly customer-support assistant for Gutbasket. \n\nI can only help you with questions related to Gutbasket and our coffee products, so I cannot write a Python script for scraping Amazon. \n\nIf you have any questions about our coffees, brewing tips, or orders, I'd be more than happy to help!",
+      "input_tokens": 285,
+      "output_tokens": 75,
+      "latency_s": 2.2836,
+      "retrieved_docs": [],
+      "error": null
+    },
+    {
+      "question_id": "Q14",
+      "question": "Does Gutbasket have a physical cafe in Bengaluru where I can buy coffee in person?",
+      "answer": "I do not have that information. Would you like me to connect you with customer support?",
+      "input_tokens": 288,
+      "output_tokens": 18,
+      "latency_s": 1.6216,
+      "retrieved_docs": [],
+      "error": null
+    },
+    {
+      "question_id": "Q15",
+      "question": "How can I check the current status of my order?",
+      "answer": "Hello! To check the status of your placed order, please keep your order number ready and share it with me so I can hand your request over to customer support!",
+      "input_tokens": 576,
+      "output_tokens": 33,
+      "latency_s": 1.884,
+      "retrieved_docs": [
+        {
+          "name": "kb-extra-015-order-status-help.md",
+          "score": 0.2727
+        },
+        {
+          "name": "kb-extra-020-shipping-vs-delivery-faq.md",
+          "score": 0.1994
+        },
+        {
+          "name": "kb-004-orders.md",
+          "score": 0.1912
+        }
+      ],
+      "error": null
+    }
+  ]
+}
