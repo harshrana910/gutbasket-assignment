@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-label="Daily Brew Hazelnut Cold Brew bottle illustration">
+  <rect width="360" height="360" rx="20" fill="#F3EDE4"/>
+  <ellipse cx="180" cy="306" rx="74" ry="12" fill="#DFD0BE"/>
+  <!-- Bottle body -->
+  <rect x="130" y="110" width="100" height="188" rx="18" fill="#3B2316"/>
+  <rect x="152" y="72" width="56" height="44" rx="8" fill="#4D2F1E"/>
+  <!-- Cap -->
+  <rect x="148" y="54" width="64" height="22" rx="6" fill="#9E5E2A"/>
+  <!-- Label -->
+  <rect x="136" y="142" width="88" height="118" rx="6" fill="#FAF6F0"/>
+  <rect x="136" y="142" width="88" height="18" rx="3" fill="#9E5E2A"/>
+  <text x="180" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="bold" fill="#FAF6F0" letter-spacing="1">GUTBASKET</text>
+  <text x="180" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#2C1B12">DAILY BREW</text>
+  <text x="180" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9E5E2A">HAZELNUT</text>
+  <text x="180" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#5A4638">COLD BREW (DEMO)</text>
+  <line x1="152" y1="228" x2="208" y2="228" stroke="#D9CBB9" stroke-width="1"/>
+  <text x="180" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#5A4638">TEMPLATE PREVIEW</text>
+</svg>

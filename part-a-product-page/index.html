@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gutbasket — Daily Brew Cold Brew</title>
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <!-- Date-controlled Promotional Banner -->
+  <aside id="offer-banner" class="offer-banner" role="region" aria-label="Promotional offer" hidden>
+    <p id="offer-banner-text" class="offer-banner__text"></p>
+  </aside>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="?product=classic" class="brand-logo" aria-label="Gutbasket home">
+        <span class="brand-logo__mark" aria-hidden="true">GB</span>
+        <span class="brand-logo__name">Gutbasket</span>
+      </a>
+
+      <nav class="product-nav" aria-label="Product variants">
+        <a href="?product=classic" class="product-nav__link" data-product="classic">Classic</a>
+        <a href="?product=hazelnut" class="product-nav__link" data-product="hazelnut">Hazelnut (Demo)</a>
+      </nav>
+
+      <div class="cart-pill" aria-live="polite">
+        <span>Demo Cart:</span>
+        <strong id="cart-count">0</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- Notice for invalid ?product= fallback or load errors -->
+    <div id="status-notice" class="status-notice" role="status" aria-live="polite" hidden></div>
+
+    <!-- Product Hero -->
+    <section class="product-hero" aria-labelledby="product-title">
+      <div class="product-media">
+        <img id="product-image" class="product-media__img" src="" alt="" width="360" height="360" />
+      </div>
+
+      <div class="product-info">
+        <div class="product-info__badges">
+          <span id="product-brand" class="badge badge--subtle"></span>
+          <span id="product-badge" class="badge badge--accent"></span>
+        </div>
+
+        <h1 id="product-title" class="product-title">Loading product...</h1>
+        <p id="product-pack" class="product-pack"></p>
+        <p id="product-summary" class="product-summary"></p>
+
+        <div class="price-box" aria-label="Pricing">
+          <div class="price-box__row">
+            <span id="product-price" class="price-current"></span>
+            <span id="product-mrp" class="price-mrp"></span>
+            <span id="product-savings" class="price-savings"></span>
+          </div>
+          <p id="product-price-note" class="price-note"></p>
+        </div>
+
+        <div class="purchase-controls">
+          <div class="qty-selector" role="group" aria-label="Quantity selector">
+            <button type="button" id="qty-decrease" class="qty-btn" aria-label="Decrease quantity">−</button>
+            <span id="qty-value" class="qty-value" aria-live="polite">1</span>
+            <button type="button" id="qty-increase" class="qty-btn" aria-label="Increase quantity">+</button>
+          </div>
+
+          <button type="button" id="add-to-cart-btn" class="btn-primary">
+            Add to Demo Cart
+          </button>
+        </div>
+
+        <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+
+    <!-- Product Details Grid -->
+    <section class="details-section" aria-label="Product details">
+      <article class="info-card">
+        <h2 class="info-card__title">Product Highlights</h2>
+        <ul id="product-benefits" class="benefits-list"></ul>
+      </article>
+
+      <article class="info-card">
+        <h2 class="info-card__title">Ingredients</h2>
+        <p id="product-ingredients" class="info-card__body"></p>
+      </article>
+
+      <article class="info-card">
+        <h2 class="info-card__title">Serving Suggestions</h2>
+        <p id="product-serving" class="info-card__body"></p>
+      </article>
+
+      <article class="info-card">
+        <h2 class="info-card__title">Storage Information</h2>
+        <p id="product-storage" class="info-card__body"></p>
+      </article>
+
+      <article class="info-card">
+        <h2 class="info-card__title">Caffeine Information</h2>
+        <p id="product-caffeine" class="info-card__body"></p>
+      </article>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="section-heading">Frequently Asked Questions</h2>
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews-section" aria-labelledby="reviews-heading">
+      <h2 id="reviews-heading" class="section-heading">Customer Reviews</h2>
+      <div id="reviews-container" class="reviews-box"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Gutbasket — Reusable JSON-Driven Product Page (Frontend Demo)</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>

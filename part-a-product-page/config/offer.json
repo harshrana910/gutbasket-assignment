@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "isDemo": true,
+  "bannerText": "Demo Promo Banner: Configurable offer slot controlled by startDate and endDate (demonstration data only).",
+  "startDate": "2026-12-01T00:00:00+05:30",
+  "endDate": "2026-12-31T23:59:59+05:30"
+}

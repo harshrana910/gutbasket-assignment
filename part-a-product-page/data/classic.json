@@ -1,0 +1,52 @@
+{
+  "id": "classic",
+  "isDemoProduct": false,
+  "brand": "Gutbasket",
+  "name": "Daily Brew Classic Cold Brew",
+  "packSize": "200ml × 6 pack",
+  "badge": "Chilled 6-Pack",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "priceNote": "Inclusive of pack pricing (6 × 200ml bottles)",
+  "image": "./assets/classic-cold-brew.svg",
+  "imageAlt": "Daily Brew Classic Cold Brew 200ml × 6 pack bottle",
+  "summary": "Ready-to-drink Daily Brew Classic Cold Brew in a convenient 200ml × 6 pack. Keep refrigerated at 2–6°C and finish within 7 days after opening.",
+  "benefits": [
+    "Convenient 200ml × 6 pack ready-to-drink cold brew format",
+    "Approximately 150mg caffeine per 200ml serving",
+    "Serve chilled straight over ice or mixed with chilled milk or water to taste",
+    "Delivered across India in 3–7 business days depending on pin code (ships in 1–2 business days)"
+  ],
+  "ingredients": "Not specified in the provided product dataset. Please refer to the physical bottle label for the complete ingredient and allergen declaration.",
+  "servingSuggestions": "Serve chilled straight over ice, or mix with chilled milk or water to taste.",
+  "storage": "Daily Brew cold brew must be refrigerated at 2–6°C. Finish within 7 days after opening.",
+  "caffeine": "One 200ml serving of cold brew contains approximately 150mg of caffeine.",
+  "faqs": [
+    {
+      "question": "How should I store Daily Brew Classic Cold Brew?",
+      "answer": "Daily Brew cold brew must be refrigerated at 2–6°C and finished within 7 days after opening."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "Each 200ml cold brew serving contains approximately 150mg of caffeine."
+    },
+    {
+      "question": "How can I serve it?",
+      "answer": "You can serve it straight over ice or mix it with chilled milk or water to taste."
+    },
+    {
+      "question": "How long does shipping and delivery take?",
+      "answer": "Orders ship within 1–2 business days, and delivery takes 3–7 business days depending on your pin code."
+    },
+    {
+      "question": "Is it safe during pregnancy, heart conditions, or while on medication?",
+      "answer": "Gutbasket products are food items, not medicine. For pregnancy, heart conditions, or medication-related questions, please consult a doctor."
+    }
+  ],
+  "reviews": {
+    "isDemoPlaceholder": true,
+    "notice": "Customer reviews are not connected in this static frontend demo. No fabricated testimonials are displayed.",
+    "items": []
+  }
+}

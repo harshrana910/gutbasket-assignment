@@ -1,0 +1,42 @@
+{
+  "id": "hazelnut",
+  "isDemoProduct": true,
+  "brand": "Gutbasket",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "packSize": "Demo pack size (unconfirmed)",
+  "badge": "Demo Template Product",
+  "price": null,
+  "mrp": null,
+  "currency": "₹",
+  "priceNote": "Demo / unconfirmed pricing — replace with verified store data before publishing.",
+  "image": "./assets/hazelnut-cold-brew.svg",
+  "imageAlt": "Daily Brew Hazelnut Cold Brew template demonstration bottle",
+  "summary": "Demonstration product entry showing that a second product can reuse the exact same JSON-driven page template without HTML or JavaScript changes.",
+  "benefits": [
+    "Demo: Reuses the exact same JSON schema and page template as Classic Cold Brew",
+    "Demo: Unconfirmed product claims and pack specs are intentionally omitted rather than invented"
+  ],
+  "ingredients": "Demo / unconfirmed — verified ingredient list not provided in assignment dataset.",
+  "servingSuggestions": "Demo: Cold brew can be served straight over ice or mixed with chilled milk or water to taste.",
+  "storage": "Daily Brew cold brew must be refrigerated at 2–6°C and finished within 7 days after opening.",
+  "caffeine": "200ml cold brew contains approximately 150mg caffeine (general cold brew reference; verify final label for this variant).",
+  "faqs": [
+    {
+      "question": "Why are price and ingredients marked as demo?",
+      "answer": "Only Daily Brew Classic Cold Brew (200ml × 6 pack, ₹540 / MRP ₹600) was confirmed in the assignment brief. This Hazelnut entry demonstrates template reuse without inventing unverified product claims."
+    },
+    {
+      "question": "How should Daily Brew cold brew be stored?",
+      "answer": "Daily Brew cold brew must be refrigerated at 2–6°C and finished within 7 days after opening."
+    },
+    {
+      "question": "What are the standard shipping and delivery timelines?",
+      "answer": "Orders ship within 1–2 business days and delivery takes 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviews": {
+    "isDemoPlaceholder": true,
+    "notice": "Customer reviews are not connected in this static frontend demo. No fabricated testimonials are displayed.",
+    "items": []
+  }
+}
